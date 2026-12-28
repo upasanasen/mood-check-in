@@ -1,4 +1,4 @@
-# Mood Check-In for Spotify AI DJ — working prototype
+# MASLOW — Mood Assessment, Safety Layer & Opt-in Wellbeing
 
 A runnable prototype of the **Mood Check-In** feature: a consent-first, EU-first
 *emotion-aware recommendation layer* where a user explicitly tells the DJ how
